@@ -1,5 +1,5 @@
 let weather = {
-    apiKey: "a52c52e5b381431765211290a756bb70",
+    apiKey: "",
     fetchWeather: function(city) {
         fetch("https://api.openweathermap.org/data/2.5/weather?q=" + city + "&units=metric&appid=" + this.apiKey
         ).then((response) => response.json())
